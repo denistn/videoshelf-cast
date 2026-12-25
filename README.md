@@ -8,6 +8,3 @@ repository pubblico. Qui non c'è altro: niente codice, token o dati della libre
 | File | Uso |
 |---|---|
 | `attesa.jpg` | Schermata di attesa (1920×1080) mostrata sulla TV quando VideoShelf è collegato ma non si guarda niente. |
-
-L'app la carica da `https://raw.githubusercontent.com/denistn/videoshelf-cast/main/attesa.jpg`:
-non rinominare il file né il ramo `main`.
